@@ -193,5 +193,18 @@
   "portability": "Same check in any stack: git check-ignore works anywhere, and in Python projects run it on planned paths before a pytest or build output folder swallows them.",
   "page": "videos/E021.html",
   "article_url": ""
+ },
+ {
+  "episode": "E014",
+  "video_id": "8CIohboLTu0",
+  "title": "I ran the same prompt twice. Three lines in CLAUDE.md changed the answer #Shorts",
+  "format": "short",
+  "published": "2026-11-28",
+  "first_line": "Same prompt, same repo, run twice: three lines in CLAUDE.md made the agent cite file:line.",
+  "repo": "notes-api",
+  "demo_repo_url": "https://github.com/agentshipped/notes-api",
+  "portability": "Same rule works in any agent rules file: AGENTS.md instead of CLAUDE.md, grep or git grep instead of rg.",
+  "page": "videos/E014.html",
+  "article_url": ""
  }
 ]
