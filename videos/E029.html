@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>I sent six bad commits at two gates. Each one missed a different one · Agent Shipped</title>
+<meta name="description" content="I sent three bad commits at a git hook and three at a Claude Code hook. Each gate stopped two and missed a different one; together they stopped all three.">
+<style>
+  :root { --bg:#0f1115; --fg:#e6e6e6; --muted:#9aa0a6; --accent:#7cc4ff; --card:#181b22; }
+  @media (prefers-color-scheme: light) { :root { --bg:#ffffff; --fg:#1a1a1a; --muted:#5f6368; --accent:#0b57d0; --card:#f3f4f6; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 16px; }
+  h1 { font-size:1.7rem; margin:0 0 8px; line-height:1.25; }
+  .meta, footer { color:var(--muted); font-size:.92rem; }
+  a { color:var(--accent); }
+  .video { position:relative; padding-top:56.25%; margin:20px 0; background:#000; border-radius:12px; overflow:hidden; }
+  .video.short { max-width:360px; padding-top:0; height:640px; margin-left:auto; margin-right:auto; }
+  .video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  .card { background:var(--card); border-radius:12px; padding:16px 20px; margin:20px 0; }
+  ul.videos { list-style:none; padding:0; } ul.videos li { padding:12px 0; border-bottom:1px solid var(--card); }
+  .tag { display:inline-block; font-size:.8rem; padding:1px 8px; border-radius:999px; background:var(--card); color:var(--muted); margin-right:8px; }
+  pre { white-space:pre-wrap; font:inherit; margin:0; }
+  footer { margin-top:40px; }
+</style>
+</head>
+<body>
+<main>
+<p class="meta"><a href="../">Agent Shipped</a> · <a href="./">All videos</a></p>
+<h1>I sent six bad commits at two gates. Each one missed a different one</h1>
+<p class="meta">E029 · Build log · 29 Nov 2026</p>
+<div class="video long"><iframe src="https://www.youtube.com/embed/N3DSkDEnKEA" title="I sent six bad commits at two gates. Each one missed a different one" allowfullscreen loading="lazy"></iframe></div>
+<p><a href="https://youtu.be/N3DSkDEnKEA">Watch on YouTube</a> · <a href="https://github.com/agentshipped/notes-api">Demo repo (notes-api)</a> · <a href="https://dev.to/agentshipped/git-hook-vs-claude-code-hook-each-missed-a-different-commit-m7m">Write-up with every command and prompt</a></p>
+<div class="card"><pre>I sent three bad commits at a git hook and three at a Claude Code hook. Each gate stopped two and missed a different one; together they stopped all three.
+Demo repo (agentshipped/notes-api): https://github.com/agentshipped/notes-api
+
+A planted failing test, three commit attempts per gate: a plain commit, the same commit hidden inside an npm script, and a commit in a fresh clone.
+The git hook missed the fresh clone, because core.hooksPath is local git config that a clone does not carry. The Claude Code hook missed the npm script, because it only reads the command text.
+You can copy the pre-commit hook, a PreToolUse hook that exits 2 and tells the agent why, and a prepare script that wires core.hooksPath on install.
+Not just JavaScript: on a Python repo both hooks run pytest, and core.hooksPath is set from a Makefile or pre-commit install instead of an npm prepare script.
+Tools: Claude Code, git hooks, npm, bash, sed
+
+
+Chapters:
+0:00 Intro
+0:57 Plant the failure
+1:25 Attempt 1: direct commit
+1:54 Attempt 2: npm run ship
+2:16 First miss
+3:12 The Claude hook
+3:47 One gate at a time
+4:24 Attempt 1 again
+4:41 The turn: npm run ship
+5:25 Second miss, then a clone
+6:15 Attempt 3: in the clone
+6:39 Both gates on
+7:21 Attempts 1 and 2, both on
+7:40 The table
+8:17 Result
+
+Check which of your own hooks fire: https://github.com/agentshipped/hooks-doctor
+
+Install the commit gate from this video as a Claude Code plugin: /plugin marketplace add agentshipped/kit, then /plugin install commit-gate@agentshipped. Source, checks and what it misses: https://github.com/agentshipped/kit</pre></div>
+<div class="card"><strong>Chapters</strong><br>0:00 Intro<br>0:57 Plant the failure<br>1:25 Attempt 1: direct commit<br>1:54 Attempt 2: npm run ship<br>2:16 First miss<br>3:12 The Claude hook<br>3:47 One gate at a time<br>4:24 Attempt 1 again<br>4:41 The turn: npm run ship<br>5:25 Second miss, then a clone<br>6:15 Attempt 3: in the clone<br>6:39 Both gates on<br>7:21 Attempts 1 and 2, both on<br>7:40 The table<br>8:17 Result</div>
+<footer>Techniques from my real projects, shown on a public demo repo.<br>Narration: AI voice. The sessions, code and errors are real. Not affiliated with Anthropic or any tool vendor.<br><a href="../privacy.html">Privacy</a> · <a href="https://www.youtube.com/@AgentShipped">YouTube</a></footer>
+</main>
+</body>
+</html>
