@@ -206,5 +206,18 @@
   "portability": "Same rule works in any agent rules file: AGENTS.md instead of CLAUDE.md, grep or git grep instead of rg.",
   "page": "videos/E014.html",
   "article_url": ""
+ },
+ {
+  "episode": "E029",
+  "video_id": "N3DSkDEnKEA",
+  "title": "I sent six bad commits at two gates. Each one missed a different one",
+  "format": "long",
+  "published": "2026-11-29",
+  "first_line": "I sent three bad commits at a git hook and three at a Claude Code hook. Each gate stopped two and missed a different one; together they stopped all three.",
+  "repo": "notes-api",
+  "demo_repo_url": "https://github.com/agentshipped/notes-api",
+  "portability": "The same pair works on any stack: a Python repo runs pytest in both hooks and wires core.hooksPath from a Makefile or pre-commit install instead of an npm prepare script.",
+  "page": "videos/E029.html",
+  "article_url": "https://dev.to/agentshipped/git-hook-vs-claude-code-hook-each-missed-a-different-commit-m7m"
  }
 ]
