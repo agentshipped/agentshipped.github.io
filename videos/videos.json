@@ -219,5 +219,18 @@
   "portability": "The same pair works on any stack: a Python repo runs pytest in both hooks and wires core.hooksPath from a Makefile or pre-commit install instead of an npm prepare script.",
   "page": "videos/E029.html",
   "article_url": "https://dev.to/agentshipped/git-hook-vs-claude-code-hook-each-missed-a-different-commit-m7m"
+ },
+ {
+  "episode": "E011",
+  "video_id": "ds5OzpN_89M",
+  "title": "Revert the fix: does the agent's new test actually fail? #Shorts",
+  "format": "short",
+  "published": "2026-12-01",
+  "first_line": "Revert only the fix and the agent's new end-to-end test must go red. Restore it and it goes green.",
+  "repo": "notes-api",
+  "demo_repo_url": "https://github.com/agentshipped/notes-api",
+  "portability": "Same check in Python with pytest instead of node --test, and git worktree or jj instead of git stash.",
+  "page": "videos/E011.html",
+  "article_url": ""
  }
 ]
