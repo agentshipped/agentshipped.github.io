@@ -232,5 +232,18 @@
   "portability": "Same check in Python with pytest instead of node --test, and git worktree or jj instead of git stash.",
   "page": "videos/E011.html",
   "article_url": ""
+ },
+ {
+  "episode": "E020",
+  "video_id": "XZ7a9_co06k",
+  "title": "My file cache served stale data on 199 of 200 rewrites #Shorts",
+  "format": "short",
+  "published": "2026-12-03",
+  "first_line": "A file cache keyed on modified time alone served stale data on 199 of 200 rewrites; keying on four file fields cut that to no of 200.",
+  "repo": "notes-api",
+  "demo_repo_url": "https://github.com/agentshipped/notes-api",
+  "portability": "Same technique in Python with os.stat st_mtime_ns plus st_size and pytest, or in Go with os.Stat ModTime().UnixNano() plus Size and go test.",
+  "page": "videos/E020.html",
+  "article_url": ""
  }
 ]
