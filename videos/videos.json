@@ -245,5 +245,18 @@
   "portability": "Same technique in Python with os.stat st_mtime_ns plus st_size and pytest, or in Go with os.Stat ModTime().UnixNano() plus Size and go test.",
   "page": "videos/E020.html",
   "article_url": ""
+ },
+ {
+  "episode": "E013",
+  "video_id": "1-4VBaPZcoo",
+  "title": "I cleared Claude Code after two tasks and the context number shrank #Shorts",
+  "format": "short",
+  "published": "2026-12-05",
+  "first_line": "I run /context after two small tasks, then /clear, then /context again, so you can see Messages drop from 12.5k tokens to 130.",
+  "repo": "agent-starter",
+  "demo_repo_url": "https://github.com/agentshipped/agent-starter",
+  "portability": "Same technique with Codex CLI or Gemini CLI: keep handoff notes in AGENTS.md or GEMINI.md instead of CLAUDE.md, then reset the session.",
+  "page": "videos/E013.html",
+  "article_url": ""
  }
 ]
