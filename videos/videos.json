@@ -258,5 +258,18 @@
   "portability": "Same technique with Codex CLI or Gemini CLI: keep handoff notes in AGENTS.md or GEMINI.md instead of CLAUDE.md, then reset the session.",
   "page": "videos/E013.html",
   "article_url": ""
+ },
+ {
+  "episode": "E030",
+  "video_id": "PlZRT3prO0g",
+  "title": "I planted two bugs behind four passing tests. A read-only agent found both",
+  "format": "long",
+  "published": "2026-12-06",
+  "first_line": "A Claude Code subagent that can only read files found 2 planted bugs behind 4 passing tests.",
+  "repo": "notes-api",
+  "demo_repo_url": "https://github.com/agentshipped/notes-api",
+  "portability": "The same read-only reviewer works in any stack: pytest, go test or JUnit instead of node --test, and the tools line (read, search, list; no edit, no shell) is the part that carries over.",
+  "page": "videos/E030.html",
+  "article_url": "https://dev.to/agentshipped/a-read-only-subagent-found-2-bugs-behind-4-green-tests-129f"
  }
 ]
