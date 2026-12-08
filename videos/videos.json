@@ -271,5 +271,18 @@
   "portability": "The same read-only reviewer works in any stack: pytest, go test or JUnit instead of node --test, and the tools line (read, search, list; no edit, no shell) is the part that carries over.",
   "page": "videos/E030.html",
   "article_url": "https://dev.to/agentshipped/a-read-only-subagent-found-2-bugs-behind-4-green-tests-129f"
+ },
+ {
+  "episode": "E026",
+  "video_id": "uyiA1uAkUBo",
+  "title": "I capped a headless Claude Code run at 10 cents. It stopped itself #Shorts",
+  "format": "short",
+  "published": "2026-12-08",
+  "first_line": "I capped a headless Claude Code run at 10 cents, and it stopped itself with exit code 1.",
+  "repo": "notes-api",
+  "demo_repo_url": "https://github.com/agentshipped/notes-api",
+  "portability": "Same idea with any agent CLI that has a spend cap, and in CI use GitHub Actions or GitLab CI, which fail the job on a non-zero exit.",
+  "page": "videos/E026.html",
+  "article_url": ""
  }
 ]
