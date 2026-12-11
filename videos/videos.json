@@ -284,5 +284,18 @@
   "portability": "Same idea with any agent CLI that has a spend cap, and in CI use GitHub Actions or GitLab CI, which fail the job on a non-zero exit.",
   "page": "videos/E026.html",
   "article_url": ""
+ },
+ {
+  "episode": "E033",
+  "video_id": "O57rb3if3DQ",
+  "title": "My agent's load tester refused 500 req/s. No flag can change that #Shorts",
+  "format": "short",
+  "published": "2026-12-10",
+  "first_line": "I asked my agent's load tester for 500 requests a second. It refused, and no flag can change that.",
+  "repo": "notes-api",
+  "demo_repo_url": "https://github.com/agentshipped/notes-api",
+  "portability": "Same idea in Python with argparse and a module-level MAX_RATE constant, or in Go with a const; k6 or wrk work the same way if you wrap them in a guard script.",
+  "page": "videos/E033.html",
+  "article_url": ""
  }
 ]
