@@ -297,5 +297,18 @@
   "portability": "Same idea in Python with argparse and a module-level MAX_RATE constant, or in Go with a const; k6 or wrk work the same way if you wrap them in a guard script.",
   "page": "videos/E033.html",
   "article_url": ""
+ },
+ {
+  "episode": "E035",
+  "video_id": "iC3YqUZAaqU",
+  "title": "My CI gate went silent for 19 minutes. One timer per step found why #Shorts",
+  "format": "short",
+  "published": "2026-12-12",
+  "first_line": "My CI gate went silent for 19 minutes. A demo repo reproduces it in seconds with 500 planted build folders. One timer per step names the slowest step.",
+  "repo": "notes-api",
+  "demo_repo_url": "https://github.com/agentshipped/notes-api",
+  "portability": "The same per-step timer works in any CI script or Makefile: a timestamp before and after each step, in bash, PowerShell (Stopwatch) or Python (time.perf_counter).",
+  "page": "videos/E035.html",
+  "article_url": ""
  }
 ]
