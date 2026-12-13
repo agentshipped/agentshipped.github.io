@@ -310,5 +310,18 @@
   "portability": "The same per-step timer works in any CI script or Makefile: a timestamp before and after each step, in bash, PowerShell (Stopwatch) or Python (time.perf_counter).",
   "page": "videos/E035.html",
   "article_url": ""
+ },
+ {
+  "episode": "E031",
+  "video_id": "axH95W3ej9w",
+  "title": "I capped one Claude Code run three ways. The clock left an empty file",
+  "format": "long",
+  "published": "2026-12-13",
+  "first_line": "I ran one unattended Claude Code task with a turn cap, a spend cap and a clock. All three stopped it, but only two left a reason and a cost.",
+  "repo": "notes-api",
+  "demo_repo_url": "https://github.com/agentshipped/notes-api",
+  "portability": "The same three layers work for any headless agent in any CI: the agent's own turn and spend limits, a clock outside it (GitHub Actions timeout-minutes, GitLab job timeout, or cron under timeout), and a wrapper that turns",
+  "page": "videos/E031.html",
+  "article_url": "https://dev.to/agentshipped/capping-a-claude-code-run-the-clock-left-an-empty-file-45lk"
  }
 ]
