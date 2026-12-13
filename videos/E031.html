@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>I capped one Claude Code run three ways. The clock left an empty file · Agent Shipped</title>
+<meta name="description" content="I ran one unattended Claude Code task with a turn cap, a spend cap and a clock. All three stopped it, but only two left a reason and a cost.">
+<style>
+  :root { --bg:#0f1115; --fg:#e6e6e6; --muted:#9aa0a6; --accent:#7cc4ff; --card:#181b22; }
+  @media (prefers-color-scheme: light) { :root { --bg:#ffffff; --fg:#1a1a1a; --muted:#5f6368; --accent:#0b57d0; --card:#f3f4f6; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 16px; }
+  h1 { font-size:1.7rem; margin:0 0 8px; line-height:1.25; }
+  .meta, footer { color:var(--muted); font-size:.92rem; }
+  a { color:var(--accent); }
+  .video { position:relative; padding-top:56.25%; margin:20px 0; background:#000; border-radius:12px; overflow:hidden; }
+  .video.short { max-width:360px; padding-top:0; height:640px; margin-left:auto; margin-right:auto; }
+  .video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  .card { background:var(--card); border-radius:12px; padding:16px 20px; margin:20px 0; }
+  ul.videos { list-style:none; padding:0; } ul.videos li { padding:12px 0; border-bottom:1px solid var(--card); }
+  .tag { display:inline-block; font-size:.8rem; padding:1px 8px; border-radius:999px; background:var(--card); color:var(--muted); margin-right:8px; }
+  pre { white-space:pre-wrap; font:inherit; margin:0; }
+  footer { margin-top:40px; }
+</style>
+</head>
+<body>
+<main>
+<p class="meta"><a href="../">Agent Shipped</a> · <a href="./">All videos</a></p>
+<h1>I capped one Claude Code run three ways. The clock left an empty file</h1>
+<p class="meta">E031 · Build log · 13 Dec 2026</p>
+<div class="video long"><iframe src="https://www.youtube.com/embed/axH95W3ej9w" title="I capped one Claude Code run three ways. The clock left an empty file" allowfullscreen loading="lazy"></iframe></div>
+<p><a href="https://youtu.be/axH95W3ej9w">Watch on YouTube</a> · <a href="https://github.com/agentshipped/notes-api">Demo repo (notes-api)</a> · <a href="https://dev.to/agentshipped/capping-a-claude-code-run-the-clock-left-an-empty-file-45lk">Write-up with every command and prompt</a></p>
+<div class="card"><pre>I ran one unattended Claude Code task with a turn cap, a spend cap and a clock. All three stopped it, but only two left a reason and a cost.
+Demo repo (agentshipped/notes-api): https://github.com/agentshipped/notes-api
+
+The bare clock left an empty result file and exit code 124. A small wrapper turns every end state into one runs.jsonl line and an exit code a CI job can fail on.
+You can copy the wrapper: the agent&#x27;s own limits, a clock outside it, and a script that writes the log line and fails the job.
+Not just JavaScript: the same three layers work for any headless agent in any CI, using timeout-minutes in GitHub Actions, the job timeout in GitLab, or cron under timeout.
+Tools: Claude Code (headless mode), coreutils timeout, bash, jq, git, GitHub Actions
+
+
+Chapters:
+0:00 Intro
+0:10 The task
+1:09 Reset
+2:02 Reset
+2:57 What each left
+3:39 The wrapper
+4:36 Fails on purpose
+5:18 Killed, still logged
+5:57 In CI
+6:37 The table
+6:56 Result
+
+Install the run cap from this video as a Claude Code plugin: /plugin marketplace add agentshipped/kit, then /plugin install run-cap@agentshipped. Source, checks and what it misses: https://github.com/agentshipped/kit</pre></div>
+<div class="card"><strong>Chapters</strong><br>0:00 Intro<br>0:10 The task<br>1:09 Reset<br>2:02 Reset<br>2:57 What each left<br>3:39 The wrapper<br>4:36 Fails on purpose<br>5:18 Killed, still logged<br>5:57 In CI<br>6:37 The table<br>6:56 Result</div>
+<footer>Techniques from my real projects, shown on a public demo repo.<br>Narration: AI voice. The sessions, code and errors are real. Not affiliated with Anthropic or any tool vendor.<br><a href="../privacy.html">Privacy</a> · <a href="https://www.youtube.com/@AgentShipped">YouTube</a></footer>
+</main>
+</body>
+</html>
