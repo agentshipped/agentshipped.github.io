@@ -323,5 +323,18 @@
   "portability": "The same three layers work for any headless agent in any CI: the agent's own turn and spend limits, a clock outside it (GitHub Actions timeout-minutes, GitLab job timeout, or cron under timeout), and a wrapper that turns",
   "page": "videos/E031.html",
   "article_url": "https://dev.to/agentshipped/capping-a-claude-code-run-the-clock-left-an-empty-file-45lk"
+ },
+ {
+  "episode": "E037",
+  "video_id": "Eqozj4yntvw",
+  "title": "My hook blocked a harmless grep. Real curl still exits 2 #Shorts",
+  "format": "short",
+  "published": "2026-12-15",
+  "first_line": "A hook that blocked any command containing the word curl also blocked a harmless grep. Anchoring the rule fixes it, and a real curl still exits 2.",
+  "repo": "agent-starter",
+  "demo_repo_url": "https://github.com/agentshipped/agent-starter",
+  "portability": "Anchor every command filter to the start of the command: grep -E '^curl( |$)' in a bash pre-commit hook, -match '^curl(\\s|$)' in a PowerShell wrapper, or re.match(r'curl(\\s|$)', cmd) in Python; CI allow and deny lists wo",
+  "page": "videos/E037.html",
+  "article_url": ""
  }
 ]
