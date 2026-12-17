@@ -336,5 +336,18 @@
   "portability": "Anchor every command filter to the start of the command: grep -E '^curl( |$)' in a bash pre-commit hook, -match '^curl(\\s|$)' in a PowerShell wrapper, or re.match(r'curl(\\s|$)', cmd) in Python; CI allow and deny lists wo",
   "page": "videos/E037.html",
   "article_url": ""
+ },
+ {
+  "episode": "E038",
+  "video_id": "TuZV9xFFDTM",
+  "title": "Two accounts, one deploy script. My agent made no writes and asked me #Shorts",
+  "format": "short",
+  "published": "2026-12-17",
+  "first_line": "Two accounts, one deploy script, one rule in CLAUDE.md: on ambiguity, stop and ask.",
+  "repo": "agent-starter",
+  "demo_repo_url": "https://github.com/agentshipped/agent-starter",
+  "portability": "Same rule with AWS_PROFILE instead of an --account flag, and a Makefile deploy target instead of the Node script.",
+  "page": "videos/E038.html",
+  "article_url": ""
  }
 ]
