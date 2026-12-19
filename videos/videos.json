@@ -349,5 +349,18 @@
   "portability": "Same rule with AWS_PROFILE instead of an --account flag, and a Makefile deploy target instead of the Node script.",
   "page": "videos/E038.html",
   "article_url": ""
+ },
+ {
+  "episode": "E039",
+  "video_id": "NmqDHNuuOrw",
+  "title": "My allow list let npm install run. One hook line stopped it #Shorts",
+  "format": "short",
+  "published": "2026-12-19",
+  "first_line": "My allow list allowed npm install. One eight-line hook blocked it with exit 2.",
+  "repo": "notes-api",
+  "demo_repo_url": "https://github.com/agentshipped/notes-api",
+  "portability": "Allow lists match by prefix in every tool, so keep the broad npm entry for tests and put one narrow check in front: a bash wrapper with grep -Eq, a Python re.match on the command, or a CI step that fails on unexpected lo",
+  "page": "videos/E039.html",
+  "article_url": ""
  }
 ]
