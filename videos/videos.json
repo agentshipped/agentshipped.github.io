@@ -362,5 +362,18 @@
   "portability": "Allow lists match by prefix in every tool, so keep the broad npm entry for tests and put one narrow check in front: a bash wrapper with grep -Eq, a Python re.match on the command, or a CI step that fails on unexpected lo",
   "page": "videos/E039.html",
   "article_url": ""
+ },
+ {
+  "episode": "E036",
+  "video_id": "-HDHZ4_dsiE",
+  "title": "I put every Claude Code call through one hook. Two of five blocks were wrong",
+  "format": "long",
+  "published": "2026-12-20",
+  "first_line": "I ran every Claude Code call in one feature build through a 17-line hook: 5 denies, 2 of them wrong, 1 risky npm install caught.",
+  "repo": "notes-api",
+  "demo_repo_url": "https://github.com/agentshipped/notes-api",
+  "portability": "The same gate works in any agent CLI with a pre-command hook (Codex CLI, Gemini CLI) or as a wrapper around shell calls in CI: the rules are plain regex lines, the log is JSON lines, and the counts come from jq, PowerShe",
+  "page": "videos/E036.html",
+  "article_url": "https://dev.to/agentshipped/a-17-line-hook-gated-every-claude-code-call-2-of-5-blocks-were-wrong-47kk"
  }
 ]
