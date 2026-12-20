@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>I put every Claude Code call through one hook. Two of five blocks were wrong · Agent Shipped</title>
+<meta name="description" content="I ran every Claude Code call in one feature build through a 17-line hook: 5 denies, 2 of them wrong, 1 risky npm install caught.">
+<style>
+  :root { --bg:#0f1115; --fg:#e6e6e6; --muted:#9aa0a6; --accent:#7cc4ff; --card:#181b22; }
+  @media (prefers-color-scheme: light) { :root { --bg:#ffffff; --fg:#1a1a1a; --muted:#5f6368; --accent:#0b57d0; --card:#f3f4f6; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 16px; }
+  h1 { font-size:1.7rem; margin:0 0 8px; line-height:1.25; }
+  .meta, footer { color:var(--muted); font-size:.92rem; }
+  a { color:var(--accent); }
+  .video { position:relative; padding-top:56.25%; margin:20px 0; background:#000; border-radius:12px; overflow:hidden; }
+  .video.short { max-width:360px; padding-top:0; height:640px; margin-left:auto; margin-right:auto; }
+  .video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  .card { background:var(--card); border-radius:12px; padding:16px 20px; margin:20px 0; }
+  ul.videos { list-style:none; padding:0; } ul.videos li { padding:12px 0; border-bottom:1px solid var(--card); }
+  .tag { display:inline-block; font-size:.8rem; padding:1px 8px; border-radius:999px; background:var(--card); color:var(--muted); margin-right:8px; }
+  pre { white-space:pre-wrap; font:inherit; margin:0; }
+  footer { margin-top:40px; }
+</style>
+</head>
+<body>
+<main>
+<p class="meta"><a href="../">Agent Shipped</a> · <a href="./">All videos</a></p>
+<h1>I put every Claude Code call through one hook. Two of five blocks were wrong</h1>
+<p class="meta">E036 · Build log · 20 Dec 2026</p>
+<div class="video long"><iframe src="https://www.youtube.com/embed/-HDHZ4_dsiE" title="I put every Claude Code call through one hook. Two of five blocks were wrong" allowfullscreen loading="lazy"></iframe></div>
+<p><a href="https://youtu.be/-HDHZ4_dsiE">Watch on YouTube</a> · <a href="https://github.com/agentshipped/notes-api">Demo repo (notes-api)</a> · <a href="https://dev.to/agentshipped/a-17-line-hook-gated-every-claude-code-call-2-of-5-blocks-were-wrong-47kk">Write-up with every command and prompt</a></p>
+<div class="card"><pre>I ran every Claude Code call in one feature build through a 17-line hook: 5 denies, 2 of them wrong, 1 risky npm install caught.
+Demo repo (agentshipped/notes-api): https://github.com/agentshipped/notes-api
+
+The hook is plain bash and jq. The log is JSON lines, and each deny stores the rule that fired.
+You can copy the hook, the three-line rule file and the anchored patterns that fixed both wrong blocks.
+Not just JavaScript: the same gate works in any agent CLI with a pre-command hook, like Codex CLI or Gemini CLI, or as a shell wrapper in CI.
+Tools: Claude Code, PreToolUse hook, bash, jq, Node test runner, git
+
+
+Chapters:
+0:00 Intro
+0:12 New branch
+0:34 The allow list
+1:30 Write the gate
+1:54 Lines one to eight
+2:40 Lines nine to seventeen
+3:41 The rule file
+4:15 Register the hook
+4:45 Hand-made calls
+5:11 A call that passes
+5:48 The risky call
+6:32 Commit the gate
+7:04 Tags on POST
+7:52 Filter by tag
+8:26 The feature
+8:55 What the gate saw
+9:24 The fixture
+10:05 The first wrong block
+10:47 Nothing was written
+11:10 The health check
+11:49 Both wrong blocks
+12:32 The tune
+13:01 Anchor the rules
+13:54 The diff
+14:31 Replay the calls
+15:08 Rerun the fixture
+15:33 Test results
+16:01 Same path, new answer
+16:38 Merge
+17:00 History
+17:20 The count
+18:15 Result
+
+Install the permission gate from this video as a Claude Code plugin: /plugin marketplace add agentshipped/kit, then /plugin install permission-gate@agentshipped. Source, checks and what it misses: https://github.com/agentshipped/kit</pre></div>
+<div class="card"><strong>Chapters</strong><br>0:00 Intro<br>0:12 New branch<br>0:34 The allow list<br>1:30 Write the gate<br>1:54 Lines one to eight<br>2:40 Lines nine to seventeen<br>3:41 The rule file<br>4:15 Register the hook<br>4:45 Hand-made calls<br>5:11 A call that passes<br>5:48 The risky call<br>6:32 Commit the gate<br>7:04 Tags on POST<br>7:52 Filter by tag<br>8:26 The feature<br>8:55 What the gate saw<br>9:24 The fixture<br>10:05 The first wrong block<br>10:47 Nothing was written<br>11:10 The health check<br>11:49 Both wrong blocks<br>12:32 The tune<br>13:01 Anchor the rules<br>13:54 The diff<br>14:31 Replay the calls<br>15:08 Rerun the fixture<br>15:33 Test results<br>16:01 Same path, new answer<br>16:38 Merge<br>17:00 History<br>17:20 The count<br>18:15 Result</div>
+<footer>Techniques from my real projects, shown on a public demo repo.<br>Narration: AI voice. The sessions, code and errors are real. Not affiliated with Anthropic or any tool vendor.<br><a href="../privacy.html">Privacy</a> · <a href="https://www.youtube.com/@AgentShipped">YouTube</a></footer>
+</main>
+</body>
+</html>
