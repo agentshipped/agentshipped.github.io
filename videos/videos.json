@@ -375,5 +375,18 @@
   "portability": "The same gate works in any agent CLI with a pre-command hook (Codex CLI, Gemini CLI) or as a wrapper around shell calls in CI: the rules are plain regex lines, the log is JSON lines, and the counts come from jq, PowerShe",
   "page": "videos/E036.html",
   "article_url": "https://dev.to/agentshipped/a-17-line-hook-gated-every-claude-code-call-2-of-5-blocks-were-wrong-47kk"
+ },
+ {
+  "episode": "E045",
+  "video_id": "RhstBeA9CHY",
+  "title": "Your /init file costs 487 tokens every session. Four lines cost 53 #Shorts",
+  "format": "short",
+  "published": "2026-12-22",
+  "first_line": "I ran /init, then /context: four rules cut the Memory files line from 487 tokens to 53.",
+  "repo": "notes-api",
+  "demo_repo_url": "https://github.com/agentshipped/notes-api",
+  "portability": "Codex CLI reads AGENTS.md and Gemini CLI reads GEMINI.md the same way; where no context breakdown exists, wc -w on the file times the number of turns.",
+  "page": "videos/E045.html",
+  "article_url": ""
  }
 ]
