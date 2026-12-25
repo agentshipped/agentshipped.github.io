@@ -388,5 +388,18 @@
   "portability": "Codex CLI reads AGENTS.md and Gemini CLI reads GEMINI.md the same way; where no context breakdown exists, wc -w on the file times the number of turns.",
   "page": "videos/E045.html",
   "article_url": ""
+ },
+ {
+  "episode": "E047",
+  "video_id": "jFHpL3RGdmM",
+  "title": "Your chat rule shows up zero times in the code after /clear #Shorts",
+  "format": "short",
+  "published": "2026-12-24",
+  "first_line": "A rule typed in chat is gone after /clear, but a one-line rule in CLAUDE.md still shows up in the new code.",
+  "repo": "notes-api",
+  "demo_repo_url": "https://github.com/agentshipped/notes-api",
+  "portability": "Same check with Codex CLI (AGENTS.md kept across /new) or Gemini CLI (GEMINI.md kept across /clear): one rule in the file, one in chat, reset, run the task, grep each error text.",
+  "page": "videos/E047.html",
+  "article_url": ""
  }
 ]
