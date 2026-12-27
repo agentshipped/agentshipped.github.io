@@ -414,5 +414,18 @@
   "portability": "Codex CLI has /compact and Gemini CLI has /compress; elsewhere, ask for a state summary in a file and start a fresh session with only that file.",
   "page": "videos/E043.html",
   "article_url": ""
+ },
+ {
+  "episode": "E040",
+  "video_id": "aqa5-tNm1yA",
+  "title": "Claude Code copies your .env into files? One hook denied 3 of 3",
+  "format": "long",
+  "published": "2026-12-27",
+  "first_line": "A Claude Code hook that blocks your .env values from every file and command the agent writes, and how I tuned it after it flagged a harmless hash.",
+  "repo": "notes-api",
+  "demo_repo_url": "https://github.com/agentshipped/notes-api",
+  "portability": "The same guard works with the pre-tool hooks of Codex CLI or Gemini CLI, or as a git pre-commit step for people, with the known values coming from whatever secret store the project uses; the JSON-lines log is countable w",
+  "page": "videos/E040.html",
+  "article_url": "https://dev.to/agentshipped/a-claude-code-env-hook-3-of-3-hand-made-leaks-denied-2993"
  }
 ]
