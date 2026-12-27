@@ -401,5 +401,18 @@
   "portability": "Same check with Codex CLI (AGENTS.md kept across /new) or Gemini CLI (GEMINI.md kept across /clear): one rule in the file, one in chat, reset, run the task, grep each error text.",
   "page": "videos/E047.html",
   "article_url": ""
+ },
+ {
+  "episode": "E043",
+  "video_id": "jKvHx8S2Ra4",
+  "title": "/compact grew a short chat from 5.5k to 8.6k tokens #Shorts",
+  "format": "short",
+  "published": "2026-12-26",
+  "first_line": "/compact replaced a short chat with what it keeps: a written summary, plus two files it read back in. On this chat that came to more than the chat itself: Messages went from 5.5k to 8.6k tokens.",
+  "repo": "agent-starter",
+  "demo_repo_url": "https://github.com/agentshipped/agent-starter",
+  "portability": "Codex CLI has /compact and Gemini CLI has /compress; elsewhere, ask for a state summary in a file and start a fresh session with only that file.",
+  "page": "videos/E043.html",
+  "article_url": ""
  }
 ]
