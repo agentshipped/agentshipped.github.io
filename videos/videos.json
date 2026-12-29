@@ -427,5 +427,18 @@
   "portability": "The same guard works with the pre-tool hooks of Codex CLI or Gemini CLI, or as a git pre-commit step for people, with the known values coming from whatever secret store the project uses; the JSON-lines log is countable w",
   "page": "videos/E040.html",
   "article_url": "https://dev.to/agentshipped/a-claude-code-env-hook-3-of-3-hand-made-leaks-denied-2993"
+ },
+ {
+  "episode": "E041",
+  "video_id": "xVi-qqxgXHs",
+  "title": "Your secret hook missed a plain password. Zero matches #Shorts",
+  "format": "short",
+  "published": "2026-12-29",
+  "first_line": "A pattern-only secret hook matched 0 times on a three-word .env password, and Claude Code wrote it into src/db.js. A second hook that checks the real .env values blocked the same prompt.",
+  "repo": "notes-api",
+  "demo_repo_url": "https://github.com/agentshipped/notes-api",
+  "portability": "Same eight-line check in any agent CLI with a pre-tool hook (Codex CLI, Gemini CLI) or as a git pre-commit step, matching .env values as fixed strings with grep -qF, Python's `in`, or PowerShell's .Contains().",
+  "page": "videos/E041.html",
+  "article_url": ""
  }
 ]
