@@ -440,5 +440,18 @@
   "portability": "Same eight-line check in any agent CLI with a pre-tool hook (Codex CLI, Gemini CLI) or as a git pre-commit step, matching .env values as fixed strings with grep -qF, Python's `in`, or PowerShell's .Contains().",
   "page": "videos/E041.html",
   "article_url": ""
+ },
+ {
+  "episode": "E046",
+  "video_id": "21toxXxYel8",
+  "title": "Logs eating your Claude Code context? A subagent kept Messages at 6k #Shorts",
+  "format": "short",
+  "published": "2026-12-31",
+  "first_line": "Let a subagent read a 400-line log and Messages in /context stays at 6k instead of 19.8k.",
+  "repo": "notes-api",
+  "demo_repo_url": "https://github.com/agentshipped/notes-api",
+  "portability": "Codex CLI or Gemini CLI: hand the read to a sub-agent or a second non-interactive run and keep only its answer, and where no context breakdown exists, wc -c divided by four estimates the cost.",
+  "page": "videos/E046.html",
+  "article_url": ""
  }
 ]
